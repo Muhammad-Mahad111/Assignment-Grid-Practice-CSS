@@ -1,0 +1,42 @@
+@media (max-width: 768px) {
+    .container h1 {
+        font-size: 2.5rem;
+    }
+    .container p {
+        font-size: 1rem;
+        margin-bottom: 30px;
+        padding: 0 20px;
+    }
+    .button-wrapper {
+        transform: scale(0.9);
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px;
+    }
+    .container h1 {
+        font-size: 2rem;
+    }
+    .container p {
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+        padding: 0 10px;
+    }
+    .button-wrapper {
+        transform: scale(0.8);
+    }
+}
+
+@media (max-width: 320px) {
+    .container h1 {
+        font-size: 1.8rem;
+    }
+    .container p {
+        font-size: 0.85rem;
+    }
+    .button-wrapper {
+        transform: scale(0.7);
+    }
+}
